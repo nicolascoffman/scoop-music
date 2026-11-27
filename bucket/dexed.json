@@ -1,10 +1,10 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "description": "Yamaha DX7 FM synthesizer emulation. Standalone plus VST3/CLAP plugin, DX7-compatible patches.",
     "homepage": "https://github.com/asb2m10/dexed",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.0/Dexed-1.1.0-win.zip",
-    "hash": "4773150a3dfa281d1caef583f493a41ed99ea95b054b5a3479780799ed6279cc",
+    "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-win.zip",
+    "hash": "567eabcfd15674aaae51ca8cbe30b003c6562aeb18ee5bef1f86249cbb3e319c",
     "bin": "Dexed.exe",
     "shortcuts": [
         [
