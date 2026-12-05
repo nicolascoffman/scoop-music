@@ -1,11 +1,11 @@
 {
-    "version": "1.4.4",
+    "version": "1.4.5",
     "description": "Command-line tool for sending MIDI messages. Companion to receivemidi and ShowMIDI.",
     "homepage": "https://github.com/gbevin/SendMIDI",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/gbevin/SendMIDI/releases/download/1.4.4/sendmidi-windows-1.4.4.zip",
-    "hash": "b8c4382fa5ce2674f69c230f08da45bb7cd5797b2022a0c187c33786c4036c30",
-    "extract_dir": "sendmidi-windows-1.4.4",
+    "url": "https://github.com/gbevin/SendMIDI/releases/download/1.4.5/sendmidi-windows-1.4.5.zip",
+    "hash": "68cbbcefa28f4bb6a90f96d87944e2b0c28189ffb5ddb4eec3b67e18bf7f9958",
+    "extract_dir": "sendmidi-windows-1.4.5",
     "bin": "sendmidi.exe",
     "checkver": {
         "github": "https://github.com/gbevin/SendMIDI"
