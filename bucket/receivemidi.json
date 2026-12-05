@@ -1,11 +1,11 @@
 {
-    "version": "1.6.2",
+    "version": "1.6.3",
     "description": "Command-line tool for monitoring and logging incoming MIDI messages.",
     "homepage": "https://github.com/gbevin/ReceiveMIDI",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/gbevin/ReceiveMIDI/releases/download/1.6.2/receivemidi-windows-1.6.2.zip",
-    "hash": "a924ff50d63eaae9c1b178c5842bc9266db8e1e6e1c1dc4530ae3fc760049bd3",
-    "extract_dir": "receivemidi-windows-1.6.2",
+    "url": "https://github.com/gbevin/ReceiveMIDI/releases/download/1.6.3/receivemidi-windows-1.6.3.zip",
+    "hash": "de41e5854ab7cda1213a09bf21aa5338a6854cf27f6e38407d138ef0466b2387",
+    "extract_dir": "receivemidi-windows-1.6.3",
     "bin": "receivemidi.exe",
     "checkver": {
         "github": "https://github.com/gbevin/ReceiveMIDI"
