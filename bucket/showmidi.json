@@ -1,10 +1,10 @@
 {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "description": "Real-time MIDI monitor that visualizes MIDI activity per channel. Standalone app plus VST3/CLAP/AU plugin.",
     "homepage": "https://github.com/gbevin/ShowMIDI",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/gbevin/ShowMIDI/releases/download/1.0.2/ShowMIDI-Windows-1.0.2.exe#/setup.exe",
-    "hash": "0a82d1a9037db9da224905333a62b53e438257e5d45143a7e0b00e281b5f9aee",
+    "url": "https://github.com/gbevin/ShowMIDI/releases/download/1.0.3/ShowMIDI-Windows-1.0.3.exe#/setup.exe",
+    "hash": "18ec47f7156909084a167338c404a7b07c8516eba17ce640a4f126081b847532",
     "innosetup": true,
     "bin": "ShowMIDI.exe",
     "shortcuts": [
