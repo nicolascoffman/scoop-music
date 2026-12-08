@@ -1,5 +1,5 @@
 {
-    "version": "1.0.38",
+    "version": "1.0.40",
     "description": "RME MADIface USB series driver (WDM/ASIO) with TotalMix FX, for Fireface UFX II / UFX III / UFX+, ADI-2 series, Digiface, MADIface, OctaMic XTC and USB.IO.",
     "homepage": "https://rme-audio.de/downloads.html",
     "license": {
@@ -13,8 +13,8 @@
         "For Babyface, Fireface UC / UCX / UCX II / UFX / 802 use 'rme-fireface-usb-driver' instead.",
         "Firmware updates (install the driver first): https://rme-audio.de/downloads/fut_madiface_win.zip"
     ],
-    "url": "https://www.rme-audio.de/downloads/driver_madiface_win_1038.zip",
-    "hash": "f2f90d135b6523235ee30c0097dabe48523b1a6f8f6e6e92fef744bc7e94bcf8",
+    "url": "https://www.rme-audio.de/downloads/driver_madiface_win_1040.zip",
+    "hash": "40a6131dd42b8bee6ffc577afb7ba0badb0c3c46b8f66204804ea127e8ea8010",
     "installer": {
         "file": "rmeinstaller.exe",
         "keep": true
