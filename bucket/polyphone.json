@@ -1,10 +1,10 @@
 {
-    "version": "2.7.3",
+    "version": "2.7.4",
     "description": "SoundFont editor for creating and editing sf2, sf3 and sfz instrument banks.",
     "homepage": "https://www.polyphone.io",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/davy7125/polyphone/releases/download/2.7.3/Polyphone_2.7.3-windows_x64-portable.zip",
-    "hash": "87ac211724855277a91911cc93db42a666406f20ff8d59c10f162b85f168c75d",
+    "url": "https://github.com/davy7125/polyphone/releases/download/2.7.4/Polyphone_2.7.4-windows_x64-portable.zip",
+    "hash": "14615131a239e0d2dbf071e93d1dd519beef66c25b56ff5a756d59d1dda9b7e6",
     "bin": "polyphone.exe",
     "shortcuts": [
         [
